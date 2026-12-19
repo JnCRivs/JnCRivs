@@ -6,7 +6,7 @@
 
 <h2>🗒️ About me</h2>
 
-<p> Near-graduate student from the Technological University of Panamá, specialized in proposing system prototypes/documentation. I'm very enthusiasthic about learning the trends in the world of both Networking and Cybersecurity.
+<p> Graduated from the Technological University of Panamá, specialized in proposing system prototypes/documentation. I'm very enthusiasthic about learning the trends in the world of both Networking and Cybersecurity.
 
 During my academic period, I was given many chances to excel in my habilities and this main page is to show off everything relevant during those days and the ones yet to come, on a personal manner so to speak.
 
